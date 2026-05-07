@@ -1,4 +1,4 @@
-# Researching-Deep-Web-Sources-and-OSINT-Tactics-for-Enumerating-Data-Points
+# Researching Deep Web Sources and OSINT Tactics for Enumerating Data Points
 This research project focused on legally and ethically gathering intelligence from deep web (non-indexed databases, academic repositories, password-protected forums) and surface web OSINT sources to enumerate data points for threat modeling and brand protection.
 Techniques included using Google dorks to find exposed .env and configuration files, querying Have I Been Pwned API for credential leaks, spidering the Tor network via custom Python scripts (using requests with SOCKS5 proxies) to access .onion sites hosting breach dumps, and extracting metadata from public documents using exiftool.
 
